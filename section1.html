@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Thqa Facility Management | About Us</title>
+    <!-- Google Fonts + Smooth Behavior -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        /* ---------- GLOBAL RESET & BASE (scoped via body container) ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* main wrapper to avoid wpbakery conflicts - everything scoped inside .thqa-about-page */
+        .thqa-about-page {
+            --primary-dark: #0F3B5D;
+            --medium-blue: #2B6CA3;
+            --light-bg: #E9F4FB;
+            --accent-orange: #F28A1F;
+            --white: #ffffff;
+            --gray-100: #f8fafc;
+            --gray-700: #1e2a3a;
+            --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+            --shadow-md: 0 20px 25px -12px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 25px 35px -12px rgba(0, 0, 0, 0.12);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+            line-height: 1.5;
+            color: #1f2d3d;
+            background-color: var(--white);
+        }
+
+        /* container width */
+        .thqa-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* typography presets */
+        .thqa-about-page h1, 
+        .thqa-about-page h2, 
+        .thqa-about-page h3 {
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .thqa-about-page h2 {
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+            position: relative;
+            display: inline-block;
+        }
+        .thqa-about-page .thqa-section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .thqa-about-page .thqa-section-title h2 {
+            margin-bottom: 0.75rem;
+        }
+        .thqa-about-page .thqa-section-title .thqa-title-underline {
+            width: 70px;
+            height: 4px;
+            background: var(--accent-orange);
+            margin: 0 auto;
+            border-radius: 4px;
+        }
+
+        /* buttons / accent */
+        .thqa-accent-text {
+            color: var(--accent-orange);
+        }
+
+        /* cards & layout */
+        .thqa-grid-2, .thqa-grid-3, .thqa-grid-4 {
+            display: grid;
+            gap: 2rem;
+        }
+        .thqa-grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .thqa-grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .thqa-grid-4 {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        /* card style */
+        .thqa-card {
+            background: var(--white);
+            border-radius: 28px;
+            padding: 1.8rem;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(43, 108, 163, 0.08);
+        }
+        .thqa-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(242, 138, 31, 0.2);
+        }
+        .thqa-icon-badge {
+            background-color: var(--light-bg);
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            margin-bottom: 1.5rem;
+            color: var(--medium-blue);
+        }
+        .thqa-icon-badge svg {
+            width: 32px;
+            height: 32px;
+            stroke: var(--medium-blue);
+            stroke-width: 1.5;
+            fill: none;
+        }
+        .thqa-icon-badge.fill-orange svg {
+            stroke: var(--accent-orange);
+        }
+        .thqa-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary-dark);
+        }
+        .thqa-card p {
+            color: #334155;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .thqa-list-styled {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        .thqa-list-styled li {
+            padding-left: 1.4rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: #2c3e4e;
+        }
+        .thqa-list-styled li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent-orange);
+            font-weight: 600;
+        }
+
+        /* Hero / chairman section */
+        .thqa-hero {
+            background: linear-gradient(105deg, var(--light-bg) 0%, #ffffff 100%);
+            border-radius: 2rem;
+            margin: 2rem 0 3rem;
+            padding: 2.5rem 2rem;
+        }
+        .thqa-chairman-quote {
+            background: white;
+            border-radius: 2rem;
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            border-left: 6px solid var(--accent-orange);
+        }
+        .thqa-chairman-quote p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #1e2f3e;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .thqa-signature {
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+        .thqa-signature span {
+            color: var(--accent-orange);
+        }
+
+        /* mission/vision row */
+        .thqa-mission-vision {
+            display: flex;
+            gap: 2rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        .thqa-mv-card {
+            flex: 1;
+            background: var(--light-bg);
+            border-radius: 2rem;
+            padding: 2rem;
+            transition: 0.2s;
+        }
+        .thqa-mv-card h3 {
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* service group */
+        .thqa-service-group {
+            background: var(--light-bg);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        .thqa-service-tag {
+            background: white;
+            border-radius: 2rem;
+            padding: 0.8rem 1.2rem;
+            text-align: center;
+            font-weight: 600;
+            color: var(--primary-dark);
+            transition: 0.2s;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+            border: 1px solid rgba(43,108,163,0.15);
+        }
+        .thqa-service-tag:hover {
+            border-color: var(--accent-orange);
+            color: var(--accent-orange);
+        }
+
+        /* responsive */
+        @media (max-width: 900px) {
+            .thqa-grid-4 { grid-template-columns: repeat(2, 1fr); }
+            .thqa-grid-3 { grid-template-columns: repeat(2, 1fr); }
+            .thqa-container { padding: 0 20px; }
+            .thqa-hero { padding: 1.5rem; }
+        }
+        @media (max-width: 640px) {
+            .thqa-grid-2, .thqa-grid-3, .thqa-grid-4 { grid-template-columns: 1fr; }
+            .thqa-mission-vision { flex-direction: column; }
+            .thqa-card { padding: 1.5rem; }
+            h2 { font-size: 1.7rem; }
+        }
+
+        /* image placeholder styles - generic, will be replaced by real images */
+        .thqa-img-placeholder {
+            background: linear-gradient(145deg, #dceaf3, #cbdde9);
+            border-radius: 28px;
+            height: 200px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--medium-blue);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background-size: cover;
+            background-position: center;
+        }
+        .thqa-img-small {
+            height: 160px;
+            margin-bottom: 1.5rem;
+        }
+        /* specific placeholder text */
+        .thqa-img-placeholder span {
+            background: rgba(255,255,240,0.7);
+            padding: 6px 14px;
+            border-radius: 50px;
+            backdrop-filter: blur(2px);
+            font-size: 0.8rem;
+        }
+
+        /* footer note */
+        .thqa-footer-note {
+            text-align: center;
+            padding: 2rem 0 3rem;
+            color: #5a6e7c;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(43,108,163,0.15);
+            margin-top: 3rem;
+        }
+
+        .thqa-bg-white {
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- entire about us section is wrapped in scoped class to avoid WP Bakery conflicts (namespace "thqa-about-page") -->
+    <div class="thqa-about-page">
+        <div class="thqa-container">
+            <!-- ========== WORD FROM THE CHAIRMAN (Hero + quote) ========== -->
+            <div class="thqa-hero">
+                <div class="thqa-grid-2" style="align-items: center;">
+                    <div>
+                        <div class="thqa-img-placeholder" style="height: 280px; background-image: linear-gradient(120deg, #0F3B5D20, #2B6CA320), url('https://thqa-eg.com/wp-content/uploads/2026/03/Little-Programmer3-400x400.jpg'); background-blend-mode: overlay;">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="thqa-chairman-quote">
+                        <h1 style="font-size: 2rem; color: var(--primary-dark); margin-bottom: 1rem;">WORD FROM THE <span class="thqa-accent-text">CHAIRMAN</span></h1>
+                        <p>“IT is my pleasure to present Thqa Facility Management as a trusted provider of integrated facility solutions, delivering excellence through innovation, expertise, and advanced technologies.</p>
+                        <p>At Thqa, we specialize in creating efficient, safe, and high-performing environments by offering comprehensive facility management services tailored to the evolving needs of our clients. Our approach is built on proactive planning, operational precision, and a strong commitment to quality in every aspect of service delivery.”</p>
+                        <div class="thqa-signature">
+                            <strong>Khaled Hanafy</strong><br>
+                            <span>Chairman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== OUR APPROACH ========== -->
+            <div style="margin: 2rem 0 2rem;">
+                <div class="thqa-section-title">
+                    <h2>OUR APPROACH</h2>
+                    <div class="thqa-title-underline"></div>
+                </div>
+                <div class="thqa-card" style="background: var(--light-bg); border-radius: 2rem; text-align: center; padding: 2.5rem;">
+                    <p style="font-size: 1.1rem; max-width: 850px; margin: 0 auto; color: #1f3a4b;">Combines qualified professionals, advanced systems, and structured operational processes to ensure that every facility operates at optimal standards. We provide tailored solutions that meet the unique needs of corporate offices, residential communities, commercial complexes, healthcare facilities, and industrial sites. Through proactive planning and continuous performance monitoring, we help our clients reduce operational risks, control costs, and maintain high-quality environments.</p>
+                </div>
+            </div>
+
+            <!-- ========== VISION & MISSION double cards ========== -->
+            <div class="thqa-mission-vision">
+                <div class="thqa-mv-card">
+                    <h3>✨ OUR VISION</h3>
+                    <p style="font-size: 1.05rem; font-weight: 500; color: #0F3B5D;">Leading provider of integrated facility management solutions recognized for excellence and reliability. To deliver innovative and sustainable services that enhance operational efficiency and asset value. To create safe, efficient, and high-performing environments that support our clients’ long-term success.</p>
+                </div>
+                <div class="thqa-mv-card">
+                    <h3>🎯 OUR MISSION</h3>
+                    <ul class="thqa-list-styled" style="margin-top: 0.5rem;">
+                        <li>Delivering consistent service quality</li>
+                        <li>Maintaining operational excellence</li>
+                        <li>Ensuring safety and compliance</li>
+                        <li>Providing cost-effective solutions</li>
+                        <li>Building long-term client partnerships</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ========== OUR CORE FACILITY SERVICES (grid 6? but we style using grid) ========== -->
+            <div class="thqa-section-title" style="margin-top: 2rem;">
+                <h2>OUR CORE FACILITY SERVICES</h2>
+                <div class="thqa-title-underline"></div>
+            </div>
+            <div class="thqa-grid-3" style="margin-bottom: 2.5rem;">
+                <!-- Maintenance -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M12 6v6l4 2m-4-8a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/><path d="M12 2v2M22 12h-2M4 12H2M12 22v-2"/></svg></div>
+                    <h3>Maintenance</h3>
+                    <p>Preventive & Corrective · HVAC · Electrical · Plumbing</p>
+                </div>
+                <!-- Cleaning -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none"><path d="M3 10h18M6 6h12M8 14h8M7 18h10"/><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div>
+                    <h3>Cleaning</h3>
+                    <p>Housekeeping Services · Hygiene & Sanitization</p>
+                </div>
+                <!-- F&B Services -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M3 3h2l2 12h10l2-12h2M8 21h8M12 15v6"/><path d="M9 7h6"/></svg></div>
+                    <h3>F&B Services</h3>
+                    <p>Corporate & Event · Food & Beverage Solutions</p>
+                </div>
+                <!-- Transportation -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M3 15h18M6 9h12M8 5h8M5 15v3h14v-3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+                    <h3>Transportation</h3>
+                    <p>Staff & VIP Transport · Fleet Solutions</p>
+                </div>
+                <!-- HSE -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M12 3L3 8l9 5 9-5-9-5zM3 13l9 5 9-5M3 18l9 5 9-5"/></svg></div>
+                    <h3>HSE</h3>
+                    <p>Fire & Safety Systems · Compliance & Risk Control</p>
+                </div>
+                <!-- Outsourcing -->
+                <div class="thqa-card">
+                    <div class="thqa-icon-badge"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+                    <h3>Outsourcing</h3>
+                    <p>Skilled Manpower Supply · Operational Support Services</p>
+                </div>
+            </div>
+
+            <!-- ========== MAINTENANCE SERVICES detailed + image placeholder ========== -->
+            <div class="thqa-service-group">
+                <div class="thqa-grid-2" style="align-items: center;">
+                    <div>
+                        <h2 style="color: var(--primary-dark); margin-bottom: 1rem;">MAINTENANCE SERVICES</h2>
+                        <ul class="thqa-list-styled">
+                            <li>Landscaping and irrigation systems</li>
+                            <li>HVAC (Heating, Ventilation & Air Conditioning) systems</li>
+                            <li>Plumbing and drainage systems</li>
+                            <li>Civil works and minor renovations</li>
+                            <li>Fire alarm and fire-fighting systems</li>
+                            <li>Electro-mechanical systems maintenance</li>
+                        </ul>
+                    </div>
+                    <div class="thqa-img-placeholder thqa-img-small" style="background-image: url('https://thqa-eg.com/wp-content/uploads/2026/04/maintenancejpg.jpg'); background-size: cover;">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== CLEANING & HOUSEKEEPING SERVICES ========== -->
+            <div class="thqa-service-group" style="background: white; border:1px solid #E9F4FB; margin-top: 1.5rem;">
+                <div class="thqa-grid-2" style="align-items: center; direction: ltr;">
+                    <div class="thqa-img-placeholder thqa-img-small" style="background-image: url('https://thqa-eg.com/wp-content/uploads/2026/04/housekeeper.jpg');">
+                        <span></span>
+                    </div>
+                    <div>
+                        <h2 style="color: var(--primary-dark);">CLEANING & HOUSEKEEPING SERVICES</h2>
+                        <p>We provide professional cleaning solutions that ensure hygienic, safe, and well-maintained environments. Our team is trained in modern cleaning techniques and utilizes advanced machinery and environmentally friendly materials to deliver consistent results.</p>
+                        <ul class="thqa-list-styled">
+                            <li>Daily housekeeping</li>
+                            <li>Deep cleaning services</li>
+                            <li>Floor polishing and treatment</li>
+                            <li>Glass and façade cleaning</li>
+                            <li>Disinfection and sanitization services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== FOOD & BEVERAGE SERVICES (detailed as per text) ========== -->
+            <div class="thqa-service-group" style="background: var(--light-bg);">
+                <div class="thqa-section-title" style="margin-bottom: 1rem;">
+                    <h2>FOOD & BEVERAGE SERVICES</h2>
+                    <div class="thqa-title-underline"></div>
+                </div>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem auto;">Our Food and Beverage Services are designed to deliver high-quality dining solutions that meet the diverse needs of corporate and institutional environments. Our services include catering, efficient kitchen management, and the delivery of a wide range of meal options tailored to different preferences, dietary requirements, and operational demands. We are committed to delivering safe, hygienic, and high-standard food and beverage services that enhance workplace satisfaction and support our clients’ operational needs.</p>
+                <div class="thqa-grid-2" style="gap: 1.5rem;">
+                    <div class="thqa-card" style="background: white;">
+                        <h3>🍽️ Catering Excellence</h3>
+                        <p>Providing daily meals and event catering solutions with a focus on quality, presentation, and client satisfaction.</p>
+                    </div>
+                    <div class="thqa-card" style="background: white;">
+                        <h3>🍳 Kitchen Operations</h3>
+                        <p>Efficient operation and supervision of kitchen facilities, ensuring food safety, hygiene compliance, and smooth workflow.</p>
+                    </div>
+                    <div class="thqa-card" style="background: white;">
+                        <h3>📋 Custom Menus</h3>
+                        <p>Developing customized, high-quality menus aligned with client expectations.</p>
+                    </div>
+                    <div class="thqa-card" style="background: white;">
+                        <h3>☕ Specialty Beverages</h3>
+                        <p>Offering freshly brewed coffee, tea, and specialty beverages with consistent quality and professional service.</p>
+                    </div>
+                    <div class="thqa-card" style="background: white;">
+                        <h3>🎉 Event Support</h3>
+                        <p>Supporting corporate events, meetings, and functions with complete food and beverage solutions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== TRANSPORTATION SERVICES ========== -->
+            <div class="thqa-service-group" style="background: white; border: 1px solid #eef4fa;">
+                <div class="thqa-grid-2" style="align-items: center;">
+                    <div>
+                        <h2 style="color: var(--primary-dark);">TRANSPORTATION SERVICES</h2>
+                        <p>Thqa provides safe, reliable, and flexible transportation solutions supported by a modern fleet of vehicles and professional drivers. All drivers are professionally trained, customer-focused, and fully compliant with safety regulations.</p>
+                        <ul class="thqa-list-styled">
+                            <li>Corporate transportation</li>
+                            <li>Staff and labor transportation</li>
+                            <li>Luxury vehicles and executive transport</li>
+                            <li>Short-term and long-term leasing solutions</li>
+                        </ul>
+                    </div>
+                    <div class="thqa-img-placeholder thqa-img-small" style="background-image: url('https://thqa-eg.com/wp-content/uploads/2026/04/transportaion.jpg');">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== HEALTH, SAFETY & ENVIRONMENT SERVICES (HSE) ========== -->
+            <div class="thqa-service-group" style="background: var(--light-bg); margin-bottom: 2rem;">
+                <div class="thqa-grid-2" style="align-items: center;">
+                    <div class="thqa-img-placeholder thqa-img-small" style="background-image: url('https://thqa-eg.com/wp-content/uploads/2026/04/hse.jpg');">
+                        <span></span>
+                    </div>
+                    <div>
+                        <h2 style="color: var(--primary-dark);">HEALTH, SAFETY & ENVIRONMENT SERVICES (HSE)</h2>
+                        <p>Safety and compliance are fundamental to our operations. Our HSE Division specializes in providing and installing advanced fire protection and safety systems.</p>
+                        <ul class="thqa-list-styled">
+                            <li>Fire alarm systems supply and installation</li>
+                            <li>Fire-fighting equipment installation</li>
+                            <li>Emergency preparedness planning</li>
+                            <li>Risk assessment and safety audits</li>
+                            <li>Compliance monitoring and reporting</li>
+                        </ul>
+                        <p style="margin-top: 1rem; font-style: italic;">Our certified engineers and safety professionals ensure that all systems meet regulatory and international standards.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- extra core values using original OUR APPROACH reprise? not needed but final integration of all services clean -->
+            <div class="thqa-footer-note">
+                <p>© Thqa Facility Management — Excellence through innovation, expertise, and advanced technologies.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.75rem;">📍 Integrated facility solutions · Proactive planning · Operational precision</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- minimal JS for any future interactivity (scoped, but optional) -->
+    <script>
+        (function() {
+            // Scoped script: any future dynamic could be added but we keep it simple.
+            // just a placeholder to ensure no conflict with WP Bakery - lightweight
+            console.log("Thqa About Us page loaded — fully scoped design.");
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<div class="thqa-fm-scope">
+
+    <!-- Hero Section -->
+    <header class="thqa-fm-hero">
+        <div class="thqa-fm-overlay"></div>
+
+        <div class="thqa-fm-content">
+            <span class="thqa-fm-tag">THQA FACILITY MANAGEMENT</span>
+            <h1>Our Work in Action <br><span>Projects & Achievements</span></h1>
+            <p>Explore real photos and videos from our completed projects and daily operations.</p>
+        </div>
+
+        <div class="thqa-fm-stats">
+            <div class="thqa-fm-sbox">
+                <strong>100+</strong>
+                <span>Projects</span>
+            </div>
+            <div class="thqa-fm-sbox">
+                <strong>Real</strong>
+                <span>Work</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery -->
+    <section class="thqa-fm-gallery">
+        <div class="thqa-fm-header">
+            <h2>Our Core Facility Services</h2>
+            <div class="thqa-fm-line"></div>
+        </div>
+
+        <div class="thqa-fm-grid">
+
+            <div class="thqa-fm-card">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800">
+                <div class="thqa-fm-info">
+                    <h3>Maintenance</h3>
+                    <p>Preventive & Corrective (HVAC, Electrical, Plumbing)</p>
+                </div>
+            </div>
+
+            <div class="thqa-fm-card">
+                <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?q=80&w=800">
+                <div class="thqa-fm-info">
+                    <h3>Cleaning</h3>
+                    <p>Housekeeping, Hygiene & Sanitization Services</p>
+                </div>
+            </div>
+
+            <div class="thqa-fm-card">
+                <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=800">
+                <div class="thqa-fm-info">
+                    <h3>F&B Services</h3>
+                    <p>Corporate & Event Food & Beverage Solutions</p>
+                </div>
+            </div>
+
+            <div class="thqa-fm-card">
+                <img src="https://thqa-eg.com/wp-content/uploads/2026/04/hse.jpg">
+                <div class="thqa-fm-info">
+                    <h3>HSE</h3>
+                    <p>Fire & Safety Systems, Compliance & Risk Control</p>
+                </div>
+            </div>
+
+            <div class="thqa-fm-card">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800">
+                <div class="thqa-fm-info">
+                    <h3>Transportation</h3>
+                    <p>Staff & VIP Transport, Fleet Solutions</p>
+                </div>
+            </div>
+
+            <div class="thqa-fm-card">
+                <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800">
+                <div class="thqa-fm-info">
+                    <h3>Outsourcing</h3>
+                    <p>Skilled Manpower Supply & Operational Support</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<style>
+.thqa-fm-scope {
+    font-family: 'Poppins', sans-serif;
+    color: #002d5b;
+}
+
+/* منع تأثير خارجي */
+.thqa-fm-scope * {
+    box-sizing: border-box;
+}
+
+.thqa-fm-scope h1,
+.thqa-fm-scope h2,
+.thqa-fm-scope h3,
+.thqa-fm-scope p,
+.thqa-fm-scope span {
+    color: inherit;
+    margin: 0;
+}
+
+/* ===== HERO ===== */
+.thqa-fm-hero {
+    position: relative;
+    z-index: 0;
+    height: 75vh;
+    min-height: 550px;
+    background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1500') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* الخلفية ورا */
+.thqa-fm-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(rgba(0,45,91,0.85), rgba(0,0,0,0.5));
+}
+
+/* المحتوى قدام */
+.thqa-fm-content,
+.thqa-fm-stats {
+    position: relative;
+    z-index: 2;
+}
+
+.thqa-fm-content {
+    max-width: 850px;
+    padding: 20px;
+}
+
+.thqa-fm-tag {
+    color: #00a8ff !important;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.thqa-fm-hero h1 {
+    color: #ffffff !important;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    margin: 15px 0;
+    font-weight: 800;
+}
+
+.thqa-fm-hero h1 span {
+    color: #00a8ff !important;
+}
+
+.thqa-fm-hero p {
+    color: #ffffff !important;
+    font-size: 1.1rem;
+}
+
+/* ===== STATS ===== */
+.thqa-fm-stats {
+    position: absolute;
+    bottom: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.thqa-fm-sbox {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    padding: 12px 30px;
+    border-radius: 12px;
+    border-left: 4px solid #00a8ff;
+    color: #fff;
+}
+
+.thqa-fm-sbox strong {
+    display: block;
+    font-size: 1.4rem;
+    color: #00a8ff !important;
+}
+
+.thqa-fm-sbox span {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #ffffff !important;
+}
+
+/* ===== GALLERY ===== */
+.thqa-fm-gallery {
+    padding: 100px 5%;
+    background: #ffffff;
+}
+
+.thqa-fm-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.thqa-fm-header h2 {
+    color: #002d5b !important;
+    font-size: 2.5rem;
+}
+
+.thqa-fm-line {
+    width: 60px;
+    height: 5px;
+    background: #00a8ff;
+    margin: 10px auto;
+}
+
+/* ===== GRID (3 → 2 → 1) ===== */
+.thqa-fm-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 992px) {
+    .thqa-fm-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .thqa-fm-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== CARD ===== */
+.thqa-fm-card {
+    position: relative;
+    height: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.thqa-fm-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.thqa-fm-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    background: linear-gradient(transparent 40%, rgba(0,45,91,0.95));
+    color: #ffffff;
+}
+
+.thqa-fm-info h3 {
+    color: #ffffff !important;
+    font-size: 1.4rem;
+}
+
+.thqa-fm-info p {
+    color: #ffffff !important;
+    font-size: 0.9rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s;
+}
+
+/* Hover */
+.thqa-fm-card:hover img {
+    transform: scale(1.1);
+}
+
+.thqa-fm-card:hover .thqa-fm-info p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .thqa-fm-stats {
+        display: none;
+    }
+
+    .thqa-fm-hero {
+        height: 65vh;
+    }
+}
+</style>

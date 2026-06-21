@@ -1,0 +1,217 @@
+<!-- ULTRA-VISIBLE PARTNERS SECTION V6 -->
+<section class="tfm-partners-v6">
+    <!-- Strong Decorative Background -->
+    <div class="tfm-v6-bg-elements">
+        <div class="tfm-v6-circle tfm-v6-navy"></div>
+        <div class="tfm-v6-circle tfm-v6-orange"></div>
+        <div class="tfm-v6-circle tfm-v6-blue"></div>
+        <div class="tfm-v6-grid-dots"></div> <!-- شبكة نقاط لضمان الرؤية -->
+    </div>
+
+    <div class="tfm-container">
+        <div class="tfm-section-header tfm-reveal">
+            <div class="tfm-tag" style="background: rgba(242, 138, 31, 0.2); color: #F28A1F;">OUR NETWORK</div>
+            <h2 style="color: #0F3B5D;">STRATEGIC PARTNERS</h2>
+            <div class="tfm-title-bar" style="background: #F28A1F;"></div>
+        </div>
+
+        <!-- Professional Tabs Nav -->
+        <div class="tfm-tabs-v6-wrapper tfm-reveal">
+            <div class="tfm-tabs-v6-nav">
+                <button class="tfm-tab-v6-btn active" onclick="openPartnerV6(event, 'v6-tab1')">Business Buildings</button>
+                <button class="tfm-tab-v6-btn" onclick="openPartnerV6(event, 'v6-tab2')">Universities & Schools</button>
+                <button class="tfm-tab-v6-btn" onclick="openPartnerV6(event, 'v6-tab3')">Factories & Residential</button>
+                <button class="tfm-tab-v6-btn" onclick="openPartnerV6(event, 'v6-tab4')">Hospitals & Banks</button>
+            </div>
+        </div>
+
+        <!-- Focused Showcase Card -->
+        <div class="tfm-gallery-v6-container tfm-reveal">
+            <div class="tfm-showcase-v6-card">
+                <div class="tfm-v6-card-header">
+                    <div class="tfm-v6-dots">
+                        <span style="background: #ff5f56;"></span>
+                        <span style="background: #ffbd2e;"></span>
+                        <span style="background: #27c93f;"></span>
+                    </div>
+                    <div class="tfm-v6-card-title">THQA PARTNERS DIRECTORY</div>
+                </div>
+                
+                <div class="tfm-v6-content">
+                    <div id="v6-tab1" class="tfm-pane-v6 active">
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/04/Little-Programmer1.jpg" alt="Business Partners">
+                    </div>
+                    <div id="v6-tab2" class="tfm-pane-v6">
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/04/Little-Programmer2.jpg" alt="Education Partners">
+                    </div>
+                    <div id="v6-tab3" class="tfm-pane-v6">
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/04/Little-Programmer3.jpg" alt="Industrial Partners">
+                    </div>
+                    <div id="v6-tab4" class="tfm-pane-v6">
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/04/Little-Programmer4.jpg" alt="Finance Partners">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .tfm-partners-v6 {
+        padding: 120px 0;
+        background-color: #f0f4f7; /* خلفية أغمق قليلاً لزيادة التباين */
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Decorative Elements - High Contrast & Motion */
+    .tfm-v6-bg-elements {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        z-index: 1;
+    }
+
+    .tfm-v6-circle {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(40px);
+        opacity: 0.5;
+        animation: tfmFloat 15s infinite alternate ease-in-out;
+    }
+
+    .tfm-v6-navy {
+        width: 400px; height: 400px;
+        background: #0F3B5D; /* الكحلي الصريح */
+        top: -100px; right: -50px;
+    }
+
+    .tfm-v6-orange {
+        width: 350px; height: 350px;
+        background: #F28A1F; /* البرتقالي الصريح */
+        bottom: -50px; left: -50px;
+        animation-delay: -5s;
+    }
+
+    .tfm-v6-blue {
+        width: 300px; height: 300px;
+        background: #2B6CA3;
+        top: 40%; left: -100px;
+        animation-delay: -2s;
+    }
+
+    /* شبكة النقاط - مرئية جداً وتملأ الفراغ */
+    .tfm-v6-grid-dots {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px);
+        background-size: 30px 30px;
+        opacity: 0.4;
+    }
+
+    @keyframes tfmFloat {
+        0% { transform: translate(0, 0) scale(1); }
+        100% { transform: translate(30px, 50px) scale(1.1); }
+    }
+
+    .tfm-container { position: relative; z-index: 10; }
+
+    /* Tabs Styling */
+    .tfm-tabs-v6-nav {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 8px;
+        border-radius: 100px;
+        display: inline-flex;
+        gap: 5px;
+        box-shadow: 0 15px 35px rgba(15, 59, 93, 0.15);
+        border: 1px solid #fff;
+        backdrop-filter: blur(10px);
+    }
+    .tfm-tabs-v6-wrapper { text-align: center; margin-bottom: 60px; }
+
+    .tfm-tab-v6-btn {
+        border: none;
+        background: transparent;
+        padding: 14px 28px;
+        border-radius: 100px;
+        font-weight: 800;
+        color: #0F3B5D;
+        cursor: pointer;
+        transition: 0.4s;
+        font-size: 14px;
+    }
+    .tfm-tab-v6-btn.active {
+        background: #0F3B5D;
+        color: #fff !important;
+        box-shadow: 0 8px 20px rgba(15, 59, 93, 0.3);
+    }
+
+    /* Showcase Card */
+    .tfm-gallery-v6-container { display: flex; justify-content: center; }
+
+    .tfm-showcase-v6-card {
+        width: 100%;
+        max-width: 950px;
+        background: #fff;
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 60px 120px rgba(15, 59, 93, 0.2);
+        border: 1px solid rgba(255,255,255,1);
+    }
+
+    .tfm-v6-card-header {
+        background: #0F3B5D; /* هيدر كحلي ليكون واضح جداً */
+        padding: 18px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .tfm-v6-dots { display: flex; gap: 10px; }
+    .tfm-v6-dots span { width: 13px; height: 13px; border-radius: 50%; }
+    .tfm-v6-card-title { font-size: 12px; font-weight: 900; color: #fff; text-transform: uppercase; letter-spacing: 2px; opacity: 0.8; }
+
+    .tfm-v6-content { padding: 40px; background: #fff; }
+
+    .tfm-pane-v6 {
+        display: none;
+        animation: tfmZoomIn 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    .tfm-pane-v6.active { display: block; }
+    .tfm-pane-v6 img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        display: block;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    @keyframes tfmZoomIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    @media (max-width: 991px) {
+        .tfm-tabs-v6-nav { flex-direction: column; width: 100%; border-radius: 20px; }
+        .tfm-tab-v6-btn { width: 100%; }
+        .tfm-showcase-v6-card { margin: 0 15px; }
+        .tfm-v6-bg-elements { opacity: 0.5; }
+    }
+</style>
+
+<script>
+    function openPartnerV6(evt, tabId) {
+        let contents = document.getElementsByClassName("tfm-pane-v6");
+        for (let i = 0; i < contents.length; i++) {
+            contents[i].style.display = "none";
+            contents[i].classList.remove("active");
+        }
+        
+        let buttons = document.getElementsByClassName("tfm-tab-v6-btn");
+        for (let i = 0; i < buttons.length; i++) {
+            buttons[i].classList.remove("active");
+        }
+        
+        document.getElementById(tabId).style.display = "block";
+        document.getElementById(tabId).classList.add("active");
+        evt.currentTarget.classList.add("active");
+    }
+</script>

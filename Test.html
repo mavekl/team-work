@@ -1,0 +1,218 @@
+<section class="home-about-section">
+    <div class="ha-container">
+        <div class="ha-grid">
+            
+            <!-- Left Side: Visual Elements -->
+            <div class="ha-image-wrapper">
+                <div class="ha-main-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" alt="Medix Medical Products and Healthcare Solutions">
+                </div>
+                <div class="ha-experience-box">
+                    <span class="ha-exp-num">MEDIX</span>
+                    <span class="ha-exp-text">Nordic Supply Network</span>
+                </div>
+            </div>
+
+            <!-- Right Side: Content -->
+            <div class="ha-content">
+                <span class="ha-tagline">About Medix</span>
+                <h2 class="ha-title">Reliable <span>Healthcare Supply Solutions</span> for the Nordic Markets</h2>
+                <div class="ha-line"></div>
+                <p class="ha-description">
+                    Medix works with medical products and healthcare-oriented supply solutions. The focus is on reliability, quality, service and a serious commercial setup for the Swedish and Nordic markets. We are building a professional offer for both private healthcare providers and public procurement, supported by documentation readiness and a strong international supply network.
+                </p>
+
+                <!-- Achievement Stats -->
+                <div class="ha-stats-grid">
+                    <div class="ha-stat-item">
+                        <i class="fas fa-file-alt"></i>
+                        <div>
+                            <h4>Documentation Readiness</h4>
+                            <p>Public Procurement</p>
+                        </div>
+                    </div>
+                    <div class="ha-stat-item">
+                        <i class="fas fa-globe-europe"></i>
+                        <div>
+                            <h4>International Network</h4>
+                            <p>Nordic Focus</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Button -->
+                <div class="ha-action">
+                    <a href="#" class="ha-btn">
+                        Learn More About Medix <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+    .home-about-section {
+        background-color: #ffffff;
+        padding: 100px 0;
+        font-family: 'Inter', 'Segoe UI', sans-serif;
+        color: #1e293b;
+        overflow: hidden;
+    }
+
+    .ha-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .ha-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: center;
+    }
+
+    /* Left Side: Images */
+    .ha-image-wrapper {
+        position: relative;
+    }
+
+    .ha-main-image img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 30px 60px rgba(0, 45, 91, 0.1);
+    }
+
+    .ha-experience-box {
+        position: absolute;
+        bottom: -30px;
+        right: -30px;
+        background: #F28A1F; /* Brand Orange */
+        color: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 15px 30px rgba(242, 138, 31, 0.3);
+        animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+
+    .ha-exp-num {
+        display: block;
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: 2px;
+    }
+
+    .ha-exp-text {
+        font-size: 14px;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    /* Right Side: Content */
+    .ha-tagline {
+        color: #F28A1F;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 14px;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .ha-title {
+        font-size: 42px;
+        line-height: 1.2;
+        color: #0F3B5D; /* Brand Navy Blue */
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+    .ha-title span {
+        color: #F28A1F;
+    }
+
+    .ha-line {
+        width: 60px;
+        height: 5px;
+        background: #0F3B5D;
+        margin-bottom: 25px;
+    }
+
+    .ha-description {
+        font-size: 18px;
+        line-height: 1.7;
+        color: #64748b;
+        margin-bottom: 40px;
+    }
+
+    /* Stats Grid */
+    .ha-stats-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .ha-stat-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .ha-stat-item i {
+        font-size: 35px;
+        color: #0F3B5D;
+    }
+
+    .ha-stat-item h4 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: #0F3B5D;
+    }
+
+    .ha-stat-item p {
+        margin: 0;
+        font-size: 14px;
+        color: #64748b;
+    }
+
+    /* Button */
+    .ha-btn {
+        background-color: #0F3B5D;
+        color: #ffffff;
+        padding: 18px 40px;
+        font-weight: 700;
+        border-radius: 10px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 25px rgba(15, 59, 93, 0.2);
+    }
+
+    .ha-btn:hover {
+        background-color: #F28A1F;
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(242, 138, 31, 0.3);
+    }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+        .ha-grid { grid-template-columns: 1fr; gap: 60px; text-align: center; }
+        .ha-line { margin: 0 auto 25px; }
+        .ha-stat-item { justify-content: center; }
+        .ha-experience-box { right: 20px; bottom: -20px; }
+    }
+</style>

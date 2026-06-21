@@ -1,0 +1,185 @@
+<!-- SECTION: OUR EXPERTISE (Independent Section) -->
+<section class="tfm-expertise-standalone">
+    <div class="tfm-container">
+        <div class="tfm-expertise-wrapper">
+            
+            <!-- Left Side: Content & CTA -->
+            <div class="tfm-exp-main tfm-reveal">
+                <div class="tfm-exp-tag">OPERATIONAL EXCELLENCE</div>
+                <h2>Proven Expertise in <span>Integrated Solutions</span></h2>
+                <p>We take pride in our technical precision and operational standards. Our performance metrics reflect our commitment to delivering world-class facility management services across all sectors.</p>
+                
+                <!-- CTA Button to Services Page -->
+                <div class="tfm-exp-action">
+                    <a href="https://thqa-eg.com/our-facility-services/" class="tfm-exp-link">
+                        Explore Our Services
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: 6 Service Progress Bars -->
+            <div class="tfm-exp-stats tfm-reveal">
+                
+                <!-- 1. Maintenance -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Maintenance Services</span>
+                        <span class="tfm-percent">95%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 95%; background: #0F3B5D;"></div></div>
+                </div>
+
+                <!-- 2. Cleaning -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Cleaning & Housekeeping</span>
+                        <span class="tfm-percent">92%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 92%; background: #2B6CA3;"></div></div>
+                </div>
+
+                <!-- 3. F&B -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Food & Beverage Services</span>
+                        <span class="tfm-percent">88%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 88%; background: #F28A1F;"></div></div>
+                </div>
+
+                <!-- 4. Transportation -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Transportation Solutions</span>
+                        <span class="tfm-percent">90%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 90%; background: #0F3B5D;"></div></div>
+                </div>
+
+                <!-- 5. HSE -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Health, Safety & Environment</span>
+                        <span class="tfm-percent">94%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 94%; background: #2B6CA3;"></div></div>
+                </div>
+
+                <!-- 6. Outsourcing -->
+                <div class="tfm-bar-group">
+                    <div class="tfm-bar-label">
+                        <span>Skilled Outsourcing</span>
+                        <span class="tfm-percent">89%</span>
+                    </div>
+                    <div class="tfm-bar-rail"><div class="tfm-bar-fill" style="width: 89%; background: #F28A1F;"></div></div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Section Base */
+    .tfm-expertise-standalone {
+        padding: 100px 0;
+        background-color: #f8fafc; /* خلفية فاتحة هادئة */
+        font-family: 'Inter', sans-serif;
+        padding-inline: 25px;
+    }
+
+    .tfm-expertise-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 80px;
+        align-items: center;
+    }
+
+    /* Left Side Styling */
+    .tfm-exp-tag {
+        color: #F28A1F;
+        font-weight: 800;
+        letter-spacing: 2px;
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+    .tfm-exp-main h2 {
+        font-size: 42px;
+        color: #0F3B5D;
+        font-weight: 800;
+        line-height: 1.2;
+        margin-bottom: 25px;
+    }
+    .tfm-exp-main h2 span { color: #F28A1F; }
+    .tfm-exp-main p {
+        color: #64748b;
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 40px;
+    }
+
+    /* Button Styling */
+    .tfm-exp-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        background: #0F3B5D;
+        color: #fff;
+        padding: 18px 35px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 10px 20px rgba(15, 59, 93, 0.15);
+    }
+    .tfm-exp-link svg { width: 20px; transition: transform 0.3s; }
+    .tfm-exp-link:hover {
+        background: #F28A1F;
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px rgba(242, 138, 31, 0.25);
+    }
+    .tfm-exp-link:hover svg { transform: translateX(5px); }
+
+    /* Progress Bars Styling */
+    .tfm-exp-stats {
+        background: #ffffff;
+        padding: 45px;
+        border-radius: 30px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.03);
+    }
+    .tfm-bar-group { margin-bottom: 25px; }
+    .tfm-bar-group:last-child { margin-bottom: 0; }
+    
+    .tfm-bar-label {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        font-weight: 700;
+        font-size: 14px;
+        color: #0F3B5D;
+        text-transform: uppercase;
+    }
+    .tfm-percent { color: #F28A1F; }
+
+    .tfm-bar-rail {
+        width: 100%;
+        height: 8px;
+        background: #f1f5f9;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+    .tfm-bar-fill {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 2s ease-in-out;
+    }
+
+    /* Responsiveness */
+    @media (max-width: 991px) {
+        .tfm-expertise-wrapper { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+        .tfm-exp-link { justify-content: center; }
+        .tfm-exp-stats { padding: 30px 20px; }
+    }
+</style>

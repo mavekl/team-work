@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>THQA Security Services | خدمات الأمن المتكاملة</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* THQA Security Services Section - Scoped Styles */
+        .thqa-security-services {
+            --thqa-orange: #f09938;
+            --thqa-orange-dark: #e67e22;
+            --thqa-blue: #2f2eb7;
+            --thqa-white: #ffffff;
+            --thqa-light-bg: #fffaf5;
+            --thqa-text-dark: #1e2a32;
+            --thqa-text-gray: #5a6874;
+            
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            background: var(--thqa-white);
+            font-family: 'Inter', sans-serif;
+            direction: ltr;
+        }
+
+        /* section header */
+        .thqa-ss-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .thqa-ss-header h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--thqa-orange);
+            letter-spacing: -0.3px;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .thqa-ss-header h2:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--thqa-orange);
+            border-radius: 4px;
+            margin: 10px auto 0;
+        }
+        .thqa-ss-header p {
+            color: var(--thqa-text-gray);
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* TAB BAR */
+        .thqa-ss-tab-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+            border-bottom: 2px solid #ffe0c0;
+            padding-bottom: 0.75rem;
+        }
+        .thqa-ss-tab-btn {
+            background: transparent;
+            border: none;
+            padding: 0.85rem 1.8rem;
+            font-size: 1rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            border-radius: 50px;
+            color: var(--thqa-text-gray);
+            font-family: inherit;
+            background: #fef5ec;
+        }
+        .thqa-ss-tab-btn i {
+            font-size: 1.1rem;
+            color: var(--thqa-orange);
+            transition: 0.2s;
+        }
+        .thqa-ss-tab-btn.active {
+            background: var(--thqa-orange);
+            color: white;
+            box-shadow: 0 6px 14px rgba(240, 153, 56, 0.3);
+        }
+        .thqa-ss-tab-btn.active i {
+            color: white;
+        }
+        .thqa-ss-tab-btn:hover:not(.active) {
+            background: #ffe6d5;
+            transform: translateY(-2px);
+        }
+
+        /* panels container */
+        .thqa-ss-panels-container {
+            min-height: 500px;
+            margin-bottom: 3rem;
+        }
+        .thqa-ss-panel {
+            display: none;
+            animation: thqaFade 0.3s ease-out;
+        }
+        .thqa-ss-panel.active-panel {
+            display: block;
+        }
+        @keyframes thqaFade {
+            from { opacity: 0; transform: translateY(8px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        /* service card with image */
+        .thqa-ss-service-card {
+            background: var(--thqa-white);
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.08);
+            border: 1px solid #ffe7d6;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .thqa-ss-service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--thqa-orange);
+            box-shadow: 0 20px 35px -10px rgba(240, 153, 56, 0.15);
+        }
+        
+        /* service image */
+        .thqa-ss-service-image {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        .thqa-ss-service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .thqa-ss-service-card:hover .thqa-ss-service-image img {
+            transform: scale(1.05);
+        }
+        
+        /* overlay gradient on image for better text readability if needed */
+        .thqa-ss-service-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to top, rgba(0,0,0,0.3), transparent);
+            pointer-events: none;
+        }
+        
+        /* content area */
+        .thqa-ss-service-content {
+            padding: 1.8rem;
+        }
+        .thqa-ss-card-icon {
+            font-size: 2.5rem;
+            color: var(--thqa-orange);
+            margin-bottom: 0.75rem;
+        }
+        .thqa-ss-service-card h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--thqa-blue);
+            margin-bottom: 1rem;
+        }
+        .thqa-ss-service-description {
+            font-size: 0.95rem;
+            color: var(--thqa-text-gray);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* K9 grid styling */
+        .thqa-ss-k9-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        .thqa-ss-k9-item {
+            background: var(--thqa-light-bg);
+            padding: 0.7rem 1rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            color: var(--thqa-blue);
+            font-size: 0.85rem;
+            text-align: center;
+            border-right: 3px solid var(--thqa-orange);
+        }
+
+        /* CTA Button */
+        .thqa-ss-cta-wrapper {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .thqa-ss-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--thqa-orange);
+            color: white;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px -6px rgba(240, 153, 56, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+        .thqa-ss-cta-btn i {
+            font-size: 1.2rem;
+            transition: transform 0.2s;
+        }
+        .thqa-ss-cta-btn:hover {
+            background: var(--thqa-orange-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px -8px rgba(240, 153, 56, 0.5);
+        }
+        .thqa-ss-cta-btn:hover i {
+            transform: translateX(5px);
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .thqa-security-services {
+                padding: 2rem 1rem;
+            }
+            .thqa-ss-header h2 {
+                font-size: 1.8rem;
+            }
+            .thqa-ss-tab-btn {
+                padding: 0.5rem 1.2rem;
+                font-size: 0.85rem;
+            }
+            .thqa-ss-service-card h3 {
+                font-size: 1.3rem;
+            }
+            .thqa-ss-service-image {
+                height: 180px;
+            }
+            .thqa-ss-cta-btn {
+                padding: 0.8rem 1.8rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="thqa-security-services">
+    <div class="thqa-ss-header">
+        <h2>Security Services</h2>
+        <p>Our Services includes Physical Security, Risk Management, Close protection Officer (CPO), Festivals / Events Security, K9</p>
+    </div>
+
+    <!-- Tabs for 5 main services -->
+    <div class="thqa-ss-tab-bar">
+        <button class="thqa-ss-tab-btn active" data-tab="physical">
+            <i class="fas fa-user-shield"></i> Physical Security
+        </button>
+        <button class="thqa-ss-tab-btn" data-tab="risk">
+            <i class="fas fa-chart-line"></i> Risk Management
+        </button>
+        <button class="thqa-ss-tab-btn" data-tab="cpo">
+            <i class="fas fa-user-secret"></i> Close Protection (CPO)
+        </button>
+        <button class="thqa-ss-tab-btn" data-tab="events">
+            <i class="fas fa-music"></i> Festivals & Events Security
+        </button>
+        <button class="thqa-ss-tab-btn" data-tab="k9">
+            <i class="fas fa-dog"></i> K9 Units
+        </button>
+    </div>
+
+    <div class="thqa-ss-panels-container">
+        
+        <!-- PANEL 1: Physical Security -->
+        <div id="thqa-physical-panel" class="thqa-ss-panel active-panel">
+            <div class="thqa-ss-service-card">
+                <div class="thqa-ss-service-image">
+                    <img src="https://images.unsplash.com/photo-1582139329536-e7284fece509?q=80&w=1000" alt="Physical Security Officer">
+                </div>
+                <div class="thqa-ss-service-content">
+                    <div class="thqa-ss-card-icon"><i class="fas fa-shield-hooded"></i></div>
+                    <h3>Physical Security</h3>
+                    <div class="thqa-ss-service-description">
+                        Our physical security services ensure a visible security presence to determine threats and provide immediate response capabilities. Trained professionals maintain a secure environment for clients and their assets.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 2: Risk Management -->
+        <div id="thqa-risk-panel" class="thqa-ss-panel">
+            <div class="thqa-ss-service-card">
+                <div class="thqa-ss-service-image">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1000" alt="Risk Assessment Meeting">
+                </div>
+                <div class="thqa-ss-service-content">
+                    <div class="thqa-ss-card-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Risk Management</h3>
+                    <div class="thqa-ss-service-description">
+                        We offer specialized Risk Management built on international security frameworks. Our team analyses external and internal threats, evaluates operational exposure, and designs layered security solutions tailored to sensitive environments.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 3: Close Protection Officer (CPO) -->
+        <div id="thqa-cpo-panel" class="thqa-ss-panel">
+            <div class="thqa-ss-service-card">
+                <div class="thqa-ss-service-image">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1000" alt="Close Protection Officer">
+                </div>
+                <div class="thqa-ss-service-content">
+                    <div class="thqa-ss-card-icon"><i class="fas fa-user-ninja"></i></div>
+                    <h3>Close Protection Officers (CPO)</h3>
+                    <div class="thqa-ss-service-description">
+                        We provide elite Close Protection Officers with backgrounds in military, law enforcement, and specialized tactical fields. These officers combine strategic intelligence with refined professional conduct to deliver seamless protective coverage – from local movements to international travel.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 4: Festivals/Events Security -->
+        <div id="thqa-events-panel" class="thqa-ss-panel">
+            <div class="thqa-ss-service-card">
+                <div class="thqa-ss-service-image">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?q=80&w=1000" alt="Event Security Crowd">
+                </div>
+                <div class="thqa-ss-service-content">
+                    <div class="thqa-ss-card-icon"><i class="fas fa-ticket-alt"></i></div>
+                    <h3>Festivals/Events Security Services</h3>
+                    <div class="thqa-ss-service-description">
+                        We provide professional festivals/Events security solutions to ensure the safety of attendees, performers, and staff. Our trained personnel manage crowd control, access points, and venue patrols, while conducting entry screening and monitoring for potential risks. We work closely with event organizers and emergency services to maintain order and ensure a safe, well-managed festival experience.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANEL 5: K9 Units -->
+        <div id="thqa-k9-panel" class="thqa-ss-panel">
+            <div class="thqa-ss-service-card">
+                <div class="thqa-ss-service-image">
+                    <img src="https://thqa-eg.com/wp-content/uploads/2026/04/k9-unit.jpg" alt="K9 Security Dog">
+                </div>
+                <div class="thqa-ss-service-content">
+                    <div class="thqa-ss-card-icon"><i class="fas fa-paw"></i></div>
+                    <h3>K9 Units: Specialized Detection and Deterrence</h3>
+                    <div class="thqa-ss-service-description">
+                        We provide reliable and highly effective K9 security services through a strategic partnership with a specialized and certified canine security company. By working with experienced handlers and professionally trained dogs.
+                    </div>
+                    <div class="thqa-ss-k9-grid">
+                        <div class="thqa-ss-k9-item">🐕 DETECTION DOG – Sniffing out threats</div>
+                        <div class="thqa-ss-k9-item">🚓 PATROL OPERATIONS – Deter potential threats</div>
+                        <div class="thqa-ss-k9-item">🔍 SEARCH OPERATIONS – Missing items, individuals</div>
+                        <div class="thqa-ss-k9-item">⚡ RAPID RESPONSE – Scare off threats</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SINGLE CTA BUTTON -->
+    <div class="thqa-ss-cta-wrapper">
+        <a href="https://thqa-eg.com/our-security-services/" class="thqa-ss-cta-btn">
+            <span>View All Security Services</span>
+            <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+<script>
+    (function() {
+        const tabBtns = document.querySelectorAll('.thqa-ss-tab-btn');
+        const panels = {
+            physical: document.getElementById('thqa-physical-panel'),
+            risk: document.getElementById('thqa-risk-panel'),
+            cpo: document.getElementById('thqa-cpo-panel'),
+            events: document.getElementById('thqa-events-panel'),
+            k9: document.getElementById('thqa-k9-panel')
+        };
+
+        function activateTab(tabId) {
+            Object.values(panels).forEach(panel => {
+                if (panel) panel.classList.remove('active-panel');
+            });
+            tabBtns.forEach(btn => btn.classList.remove('active'));
+            if (panels[tabId]) panels[tabId].classList.add('active-panel');
+            tabBtns.forEach(btn => {
+                if (btn.getAttribute('data-tab') === tabId) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const tabValue = this.getAttribute('data-tab');
+                if (tabValue === 'physical') activateTab('physical');
+                else if (tabValue === 'risk') activateTab('risk');
+                else if (tabValue === 'cpo') activateTab('cpo');
+                else if (tabValue === 'events') activateTab('events');
+                else if (tabValue === 'k9') activateTab('k9');
+            });
+        });
+
+        if (panels.physical && !panels.physical.classList.contains('active-panel')) {
+            activateTab('physical');
+        }
+    })();
+</script>
+
+</body>
+</html>

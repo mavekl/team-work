@@ -1,0 +1,200 @@
+<!-- MEDIA GALLERY PREVIEW SECTION -->
+<section class="tfm-gallery-cta-v1">
+    <div class="tfm-container">
+        <div class="tfm-gallery-cta-wrapper">
+            
+            <!-- Left: Text Content -->
+            <div class="tfm-gallery-text tfm-reveal">
+                <div class="tfm-tag">BEHIND THE SCENES</div>
+                <h2>Visual Journey of <span>Excellence</span></h2>
+                <p>Explore our integrated facility solutions in action. From advanced maintenance to large-scale operations, witness how we maintain the highest standards across Egypt’s prestigious projects.</p>
+                
+                <div class="tfm-gallery-features">
+                    <div class="tfm-g-feat">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        <span>Project Photos</span>
+                    </div>
+                    <div class="tfm-g-feat">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                        <span>Operational Videos</span>
+                    </div>
+                </div>
+
+                <a href="https://thqa-eg.com/gallery/" class="tfm-gallery-btn">
+                    Explore Full Gallery
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+            </div>
+
+            <!-- Right: Interactive Visual Teaser -->
+            <div class="tfm-gallery-visual tfm-reveal">
+                <div class="tfm-visual-stack">
+                    <div class="tfm-stack-item item-main">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1000&auto=format&fit=crop" alt="Maintenance">
+                    </div>
+                    <div class="tfm-stack-item item-sub">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1000&auto=format&fit=crop" alt="Operations">
+                        <div class="tfm-play-hint">
+                            <div class="tfm-play-icon">▶</div>
+                        </div>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="tfm-orange-box"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    .tfm-gallery-cta-v1 {
+        padding: 120px 0;
+        background: #0F3B5D; /* خلفية كحلية فخمة */
+        position: relative;
+        overflow: hidden;
+        color: #fff;
+        padding-inline: 25px;
+    }
+
+    /* Decorative background pattern */
+    .tfm-gallery-cta-v1::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+
+    .tfm-gallery-cta-wrapper {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 80px;
+        align-items: center;
+        position: relative;
+        z-index: 5;
+    }
+
+    /* Text Side */
+    .tfm-gallery-text h2 {
+        font-size: 48px;
+        font-weight: 800;
+        margin-bottom: 25px;
+        line-height: 1.2;
+    }
+    .tfm-gallery-text h2 span { color: #F28A1F; }
+    .tfm-gallery-text p {
+        font-size: 18px;
+        opacity: 0.8;
+        margin-bottom: 40px;
+        line-height: 1.8;
+    }
+
+    .tfm-gallery-features {
+        display: flex;
+        gap: 30px;
+        margin-bottom: 45px;
+    }
+    .tfm-g-feat {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 700;
+        font-size: 15px;
+    }
+    .tfm-g-feat svg { width: 24px; color: #F28A1F; }
+
+    /* Button Styling */
+    .tfm-gallery-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        background: #F28A1F;
+        color: #fff;
+        padding: 20px 40px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 30px rgba(242, 138, 31, 0.3);
+    }
+    .tfm-gallery-btn svg { width: 20px; transition: transform 0.3s; }
+    .tfm-gallery-btn:hover {
+        transform: scale(1.05);
+        background: #fff;
+        color: #0F3B5D;
+    }
+    .tfm-gallery-btn:hover svg { transform: translateX(8px); }
+
+    /* Visual Side */
+    .tfm-visual-stack {
+        position: relative;
+        height: 500px;
+    }
+    .tfm-stack-item {
+        position: absolute;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+        border: 4px solid rgba(255,255,255,0.1);
+    }
+    .item-main {
+        width: 80%;
+        height: 80%;
+        top: 0; left: 0;
+        z-index: 2;
+    }
+    .item-sub {
+        width: 60%;
+        height: 50%;
+        bottom: 0; right: 0;
+        z-index: 4;
+        border-color: #F28A1F;
+    }
+    .tfm-stack-item img { width: 100%; height: 100%; object-fit: cover; }
+
+    .tfm-orange-box {
+        position: absolute;
+        width: 150px; height: 150px;
+        background: #F28A1F;
+        top: -20px; right: 50px;
+        border-radius: 20px;
+        z-index: 1;
+        opacity: 0.3;
+        animation: rotateBox 20s infinite linear;
+    }
+
+    .tfm-play-hint {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(15, 59, 93, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .tfm-play-icon {
+        width: 60px; height: 60px;
+        background: #fff;
+        color: #F28A1F;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        box-shadow: 0 0 0 10px rgba(255,255,255,0.2);
+    }
+
+    @keyframes rotateBox {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 991px) {
+        .tfm-gallery-cta-wrapper { grid-template-columns: 1fr; gap: 60px; text-align: center; }
+        .tfm-gallery-features { justify-content: center; }
+        .tfm-visual-stack { height: 400px; max-width: 500px; margin: 0 auto; }
+        .tfm-gallery-text h2 { font-size: 36px; }
+    }
+</style>

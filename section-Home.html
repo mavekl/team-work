@@ -1,0 +1,249 @@
+
+ <!-- THQA Group Gateway Page -->
+<div class="thqa-gateway-wrapper">
+    
+    <!-- Background Layer with Subtle Animation -->
+    <div class="gateway-bg-animation"></div>
+    <div class="gateway-overlay"></div>
+
+    <div class="gateway-content">
+        <div class="gateway-container">
+            
+            <!-- Logo Section 1: Security -->
+            <a href="https://thqa-eg.com/security/" class="gateway-card security-side">
+                <div class="card-inner">
+                    <div class="logo-box">
+                        <!-- استبدل الرابط أدناه بلوجو الأمن الخاص بك -->
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/03/Thqa-security-logo.png" alt="THQA Security" class="gateway-logo">
+                    </div>
+                    <h2 class="gateway-title">SECURITY <br><span>SERVICES</span></h2>
+                    <div class="gateway-btn">ENTER SITE</div>
+                </div>
+            </a>
+
+            <!-- Divider Line -->
+            <div class="gateway-divider"></div>
+
+            <!-- Logo Section 2: Facility -->
+            <a href="https://thqa-eg.com/Facility/" class="gateway-card facility-side">
+                <div class="card-inner">
+                    <div class="logo-box">
+                        <!-- استبدل الرابط أدناه بلوجو إدارة المرافق الخاص بك -->
+                        <img src="https://thqa-eg.com/wp-content/uploads/2026/03/Thqa-Logo-wite-137.png" alt="THQA Facility" class="gateway-logo" >
+                    </div>
+                    <h2 class="gateway-title">FACILITY <br><span>MANAGEMENT</span></h2>
+                    <div class="gateway-btn">ENTER SITE</div>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Minimal Tagline -->
+    <div class="gateway-footer">
+        <p>THQA GROUP — GUARDIANS OF YOUR PEACE & ASSETS</p>
+    </div>
+</div>
+
+<style>
+    /* RESET & BASE */
+    .thqa-gateway-wrapper {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100vh;
+        background: #050a18;
+        font-family: 'Inter', sans-serif;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 99999; /* لضمان ظهورها فوق كل شيء في الووردبريس */
+    }
+
+    /* ANIMATED BACKGROUND */
+    .gateway-bg-animation {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        filter: grayscale(100%) brightness(0.3);
+        animation: subtleZoom 20s infinite alternate ease-in-out;
+    }
+
+    @keyframes subtleZoom {
+        0% { transform: scale(1); }
+        100% { transform: scale(1.1); }
+    }
+
+    .gateway-overlay {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: linear-gradient(to right, rgba(27, 27, 125, 0.7) 0%, rgba(15, 59, 93, 0.7) 100%);
+    }
+
+    /* CONTENT LAYOUT */
+    .gateway-content {
+        position: relative;
+        z-index: 10;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    .gateway-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 0 50px;
+    }
+
+    /* CARDS STYLING */
+    .gateway-card {
+        text-decoration: none;
+        color: #fff;
+        text-align: center;
+        flex: 1;
+        transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        padding: 40px;
+        border-radius: 20px;
+        position: relative;
+    }
+
+    .gateway-card:hover {
+        transform: translateY(-15px);
+    }
+
+    .logo-box {
+        /* margin-bottom: 30px;
+        transition: 0.5s; */
+        margin-bottom: 30px;
+        transition: 0.5s;
+        height: 140px;              /* تثبيت ارتفاع اللوجو */
+        display: flex;
+        align-items: center;        /* توسيط رأسي */
+        justify-content: center;    /* توسيط أفقي */
+    }
+
+    .gateway-logo {
+        /* max-width: 220px;
+        height: auto;*/
+        filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5)); 
+        max-width: 220px;
+        max-height: 100%;   /* يمنع اختلاف الارتفاع */
+        height: auto;
+    }
+
+    .gateway-title {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+        line-height: 1.2;
+        opacity: 0.8;
+        transition: 0.5s;
+    }
+
+    .gateway-title span {
+        font-weight: 300;
+        font-size: 18px;
+    }
+
+    .gateway-card:hover .gateway-title {
+        opacity: 1;
+        letter-spacing: 4px;
+    }
+
+    /* BUTTONS */
+    .gateway-btn {
+        display: inline-block;
+        padding: 12px 35px;
+        border: 1px solid rgba(255,255,255,0.3);
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 2px;
+        transition: 0.4s;
+    }
+
+    .security-side:hover .gateway-btn {
+        background: #E59422; /* Security Gold */
+        border-color: #E59422;
+        color: #000;
+    }
+
+    .facility-side:hover .gateway-btn {
+        background: #F28A1F; /* Facility Orange */
+        border-color: #F28A1F;
+        color: #fff;
+    }
+
+    /* DIVIDER */
+    .gateway-divider {
+        width: 1px;
+        height: 300px;
+        background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.2), transparent);
+        margin: 0 40px;
+    }
+
+    /* FOOTER */
+    .gateway-footer {
+        position: absolute;
+        bottom: 40px;
+        width: 100%;
+        text-align: center;
+        z-index: 10;
+        color: rgba(255,255,255,0.4);
+        font-size: 12px;
+        letter-spacing: 3px;
+        font-weight: 600;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .gateway-container {
+            flex-direction: column;
+            padding: 20px;
+        }
+        .gateway-divider {
+            width: 80%;
+            height: 1px;
+            margin: 40px 0;
+        }
+        .gateway-logo {
+            max-width: 160px;
+        }
+        .gateway-title {
+            font-size: 22px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .gateway-footer {
+           display: none;
+        }
+        
+    }
+
+
+    .gateway-logo {
+        max-width: 220px;
+        height: auto;
+        /* إضافة ظل فاتح ناعم جداً يبرز الألوان الزرقاء الداكنة */
+        filter: drop-shadow(0 0 10px rgba(255,255,255,0.2)); 
+        transition: all 0.4s ease;
+    }
+
+    /* تأثير عند الوقوف بالماوس لإبراز اللوجو أكثر */
+    .gateway-card:hover .gateway-logo {
+        filter: drop-shadow(0 0 15px rgba(255,255,255,0.4)) brightness(1.1);
+        transform: scale(1.05);
+    }
+
+    /* إضافة لمسة إضافية لجهة الفاسيليتي تحديداً إذا أردت */
+    .facility-side .gateway-logo {
+        /* إذا كان اللوجو غامقاً جداً، يمكننا تفتيحه قليلاً برمجياً */
+        filter: drop-shadow(0 0 8px rgba(255,255,255,0.3));
+    }
+</style>

@@ -1,0 +1,36 @@
+<div class="row section-form">
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-sm-12 col-md-6 "> [text YourName placeholder "Your Name"]</div>
+            <div class="col-sm-12 col-md-6 ">[tel* Phone placeholder "Phone"]</div>
+        </div>
+    </div>
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-sm-12 col-md-6 "> [email Emailaddress placeholder "Email address"]</div>
+            <div class="col-sm-12 col-md-6 ">[date* PickaDate placeholder "Pick a Date"]</div>
+        </div>
+
+    </div>
+    <div class="col-sm-12">
+        <div class="row">
+            <div class="col-sm-12 col-md-12 ">[textarea Message placeholder "Message"]
+            </div>
+        </div>
+    </div>
+<div class="col-sm-12">
+        <div class="row">
+            <div class="col-sm-12 col-md-4 ">[submit "Book My Security"]</div>
+            <div class="col-sm-12 col-md-8 ">
+
+   
+<p class="text-right"><i aria-hidden="true"></i>Trusted by 200+ Clients Across Egypt</p>
+
+       
+           
+  
+
+</div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,152 @@
+<!-- Photos & Videos Page For Facilities -->
+ <!-- at home page of facility delete some services -->
+  <!-- transport - change to Transportation -->
+
+<!-- Thqa Professional Hero Section -->
+<section class="thqa-premium-hero">
+    <div class="hero-bg-overlay"></div>
+    
+    <div class="hero-container">
+        <div class="hero-content">
+            <span class="hero-badge">Professional Facility Services</span>
+            <h1 class="hero-title">
+                Thqa Facility <br>
+                <span class="text-accent">Management</span>
+            </h1>
+            <p class="hero-subtitle">
+                A leader in integrated facility services, providing maintenance, cleaning, safety systems, and operational support for businesses and institutions.
+            </p>
+            <div class="hero-action">
+                <a href="#contact" class="btn-main">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Decorative Element -->
+    <div class="hero-bottom-shape">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V46.35C50.67,65.6,101.32,84.92,152.48,97.43c51.15,12.5,103.65,15.1,155.69,8.58Z" class="shape-fill"></path>
+        </svg>
+    </div>
+</section>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;800&display=swap');
+
+    .thqa-premium-hero {
+        position: relative;
+        height: 100vh;
+        min-height: 650px;
+        background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1500') center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        font-family: 'Lexend', sans-serif;
+        overflow: hidden;
+        color: #ffffff;
+    }
+
+    .hero-bg-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(0, 45, 91, 0.95) 0%, rgba(0, 45, 91, 0.7) 50%, rgba(0, 168, 255, 0.2) 100%);
+        z-index: 1;
+    }
+
+    .hero-container {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 40px;
+    }
+
+    .hero-content {
+        max-width: 750px;
+    }
+
+    .hero-badge {
+        display: inline-block;
+        background: rgba(0, 168, 255, 0.15);
+        border: 1px solid rgba(0, 168, 255, 0.4);
+        padding: 8px 20px;
+        border-radius: 50px;
+        font-size: 0.9rem;
+        font-weight: 400;
+        letter-spacing: 1px;
+        color: #00a8ff;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 6vw, 4.5rem);
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 20px;
+    }
+
+    .text-accent {
+        color: #00a8ff;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1.1rem, 2vw, 1.3rem);
+        line-height: 1.6;
+        opacity: 0.9;
+        font-weight: 300;
+        margin-bottom: 40px;
+        max-width: 650px;
+    }
+
+    .btn-main {
+        display: inline-block;
+        background: #00a8ff;
+        color: #ffffff;
+        padding: 18px 45px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0, 168, 255, 0.3);
+    }
+
+    .btn-main:hover {
+        background: #ffffff;
+        color: #002d5b;
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Decorative Bottom Shape */
+    .hero-bottom-shape {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        transform: rotate(180deg);
+        z-index: 2;
+    }
+
+    .hero-bottom-shape svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        height: 70px;
+    }
+
+    .hero-bottom-shape .shape-fill {
+        fill: #f9f9f9; /* اجعل هذا اللون مطابقاً للون السيكشن الذي يلي الهيرو */
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .hero-container { padding: 0 25px; text-align: center; }
+        .hero-content { margin: 0 auto; }
+        .hero-subtitle { margin-left: auto; margin-right: auto; }
+        .hero-bottom-shape svg { height: 40px; }
+    }
+</style>
